@@ -42,3 +42,13 @@ open .build/TyporaClip.app
 The build uses Swift, AppKit, Image I/O and the Carbon hotkey API. No packages to install. Tests use generated images and a private test pasteboard. A rebuild can require reauthorizing Accessibility because the app is ad hoc signed.
 
 Independent project. No affiliation with Typora.
+
+## Credits
+
+[Lorre-Ramon](https://github.com/Lorre-Ramon) conceived TyporaClip, defined the workflow, and tested it in Typora. [OpenAI Codex](https://openai.com/codex/) implemented the Swift app, wrote the automated tests, investigated Typora’s image preview limit, and prepared the macOS release.
+
+## License
+
+Copyright © 2026 Lorre-Ramon. TyporaClip uses the [MIT + NO ANTHROPIC License (MITNA-1.0)](LICENSE). Section 2 excludes Anthropic and specified related parties and restricts processing the project with Claude or other Anthropic services.
+
+The [upstream license template](https://github.com/Learnmore-smart/mitna/blob/8aa90e8bf7b7dfa25a3311cc9b0eb29ea1aeee5c/LICENSE) is maintained by Learnmore-smart.

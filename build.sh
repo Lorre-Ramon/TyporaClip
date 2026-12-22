@@ -11,7 +11,8 @@ if [[ "${1:-}" == test ]]; then
   exit
 fi
 app=".build/TyporaClip.app"
-mkdir -p "$app/Contents/MacOS"
+mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
+cp LICENSE "$app/Contents/Resources/LICENSE"
 cp Info.plist "$app/Contents/"
 for arch in arm64 x86_64; do
   "$swiftc_path" -swift-version 5 -O -target "$arch-apple-macos13.0" Sources/*.swift -o ".build/$arch"
